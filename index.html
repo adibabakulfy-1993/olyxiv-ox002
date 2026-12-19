@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Gatsby, a modern React-based framework for building fast, secure, and scalable web experiences.">
+  <meta name="theme-color" content="#663399">
+  <title>Gatsby | Modern Web Development</title>
+  <link rel="icon" href="https://www.gatsbyjs.com/favicon-32x32.png" type="image/png">
+  <style>
+    :root{--purple:#663399;--ink:#211631;--muted:#665d70;--bg:#fbf9ff;--line:#ece5f5}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{height:78px;border-bottom:1px solid var(--line);display:flex;align-items:center;background:#fff}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:25px;letter-spacing:-1px}
+    .mark{width:38px;height:38px;border-radius:50%;background:var(--purple);display:grid;place-items:center;color:#fff;font-size:23px;font-weight:800}
+    .links{display:flex;gap:26px;color:#51465e;font-size:14px;font-weight:600}
+    .links a:hover{color:var(--purple)}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:8px;background:var(--purple);color:#fff;font-weight:700;font-size:14px;box-shadow:0 7px 18px #66339925}
+    .btn:hover{background:#51277d}.btn.outline{background:#fff;color:var(--purple);border:1px solid #d9c9ea;box-shadow:none}
+    .hero{background:radial-gradient(circle at 85% 20%,#eee2ff 0,transparent 30%),linear-gradient(135deg,#fbf8ff,#fff 65%);padding:92px 0 84px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:55px}
+    .eyebrow{display:inline-block;background:#f0e8fa;color:var(--purple);padding:6px 12px;border-radius:30px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+    h1{font-size:clamp(42px,6vw,66px);line-height:1.06;letter-spacing:-.055em;margin:22px 0;color:#241433}
+    h1 span{color:var(--purple)}.lead{font-size:18px;color:var(--muted);max-width:590px;margin:0 0 28px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}.visual{position:relative;min-height:330px;display:grid;place-items:center}
+    .orb{width:260px;height:260px;border-radius:50%;background:linear-gradient(145deg,#814ac0,#4c247c);display:grid;place-items:center;color:#fff;font-size:126px;font-weight:800;box-shadow:0 30px 70px #66339945;position:relative}
+    .orb:after{content:"";position:absolute;inset:18px;border:1px solid #ffffff55;border-radius:50%}
+    .float{position:absolute;background:#fff;border:1px solid var(--line);padding:13px 17px;border-radius:12px;box-shadow:0 12px 35px #29163b12;font-size:13px;font-weight:700}
+    .float.one{top:38px;left:0}.float.two{bottom:38px;right:0}
+    section{padding:76px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 38px}
+    h2{font-size:clamp(28px,4vw,40px);line-height:1.15;letter-spacing:-.035em;margin:0 0 12px}
+    .section-head p,.card p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{border:1px solid var(--line);border-radius:16px;padding:25px;background:#fff;transition:.2s}
+    .card:hover{transform:translateY(-4px);box-shadow:0 16px 38px #29163b0d}
+    .ico{width:45px;height:45px;border-radius:12px;background:#f1eafa;color:var(--purple);display:grid;place-items:center;font-size:22px;margin-bottom:17px}
+    .card h3{margin:0 0 8px;font-size:19px}
+    .band{background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .band-inner{display:flex;align-items:center;justify-content:space-between;gap:30px}
+    .band p{color:var(--muted);max-width:620px;margin:10px 0 0}
+    footer{padding:30px 0;color:#786e81;font-size:13px}
+    .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:760px){.links{display:none}.hero{padding:65px 0}.hero-grid{grid-template-columns:1fr;gap:25px}.visual{min-height:270px}.orb{width:210px;height:210px;font-size:100px}.cards{grid-template-columns:1fr}.band-inner{align-items:flex-start;flex-direction:column}section{padding:58px 0}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#" aria-label="Gatsby home"><span class="mark">G</span><span>Gatsby</span></a>
+      <nav class="links" aria-label="Main navigation">
+        <a href="#features">Features</a><a href="#workflow">How it works</a><a href="https://www.gatsbyjs.com/docs/" target="_blank" rel="noopener">Documentation</a>
+      </nav>
+      <a class="btn" href="https://www.gatsbyjs.com/" target="_blank" rel="noopener">Explore Gatsby ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">Modern web development</span>
+          <h1>Build the web.<br><span>Make it fast.</span></h1>
+          <p class="lead">Discover Gatsby — a React-based framework designed to help developers create fast, secure, and scalable websites with a flexible modern workflow.</p>
+          <div class="actions">
+            <a class="btn" href="https://www.gatsbyjs.com/docs/" target="_blank" rel="noopener">Get started</a>
+            <a class="btn outline" href="#features">Discover features</a>
+          </div>
+        </div>
+        <div class="visual" aria-label="Gatsby-inspired purple logo illustration">
+          <div class="float one">⚡ Performance focused</div>
+          <div class="orb">G</div>
+          <div class="float two">✦ Built for developers</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>A modern foundation for your next site</h2>
+          <p>Bring your content, tools, and front-end experience together with a flexible development approach.</p>
+        </div>
+        <div class="cards">
+          <article class="card"><div class="ico">⚡</div><h3>Performance minded</h3><p>Build responsive experiences with modern front-end tooling and performance-focused features.</p></article>
+          <article class="card"><div class="ico">◇</div><h3>Flexible content</h3><p>Connect content from APIs, CMS platforms, and other sources to create rich web experiences.</p></article>
+          <article class="card"><div class="ico">⌘</div><h3>Developer friendly</h3><p>Use the React ecosystem and familiar development tools to shape projects to your needs.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="workflow">
+      <div class="wrap band-inner">
+        <div><h2>Start building with confidence.</h2><p>Read the official guides, explore examples, and learn how Gatsby fits into your development workflow.</p></div>
+        <a class="btn" href="https://www.gatsbyjs.com/docs/" target="_blank" rel="noopener">Read the documentation ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <span>© <span id="year"></span> Gatsby-inspired landing page.</span>
+      <span>Independent informational page · Not an official Gatsby or OpenStack website.</span>
+    </div>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
